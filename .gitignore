@@ -1,0 +1,13 @@
+# Windows
+
+Thumbs.db
+Desktop.ini
+
+# VS Code
+
+.vscode/
+
+# Wireshark capture files
+
+*.pcapng
+*.pcap
